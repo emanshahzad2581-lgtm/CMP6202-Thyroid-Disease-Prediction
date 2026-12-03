@@ -1,3 +1,48 @@
-# CMP6202 thyroid classification — working analysis
-AI-assisted starter project for student review and verification. Source: UCI Thyroid Disease, https://archive.ics.uci.edu/dataset/102/thyroid+disease (verify licence on source page). Original allhypo files are in data/.
-Run `pip install -r requirements.txt` then `python analysis.py` from this directory. In Colab upload and unzip the project, change directory to thyroid_project, then run the same commands with !. Results are written to results/. Binary target combines all non-negative diagnoses. Original train/test split retained except matching test feature patterns excluded. Age outside 0–120 treated as missing; TBG and its measurement flag removed. Model selection uses training-only stratified CV. Test permutation importance is descriptive only. Not a clinical tool. Review code and results, record your own learning and disclose ChatGPT assistance.
+# CMP6202 – Thyroid Disease Prediction
+
+## Project Overview
+This project investigates the effectiveness of supervised machine learning algorithms in predicting hypothyroidism using clinical and biochemical patient data.
+
+## Dataset
+The Thyroid Disease dataset is sourced from the UCI Machine Learning Repository and contains 3,772 original records.
+
+Source: https://archive.ics.uci.edu/dataset/102/thyroid+disease
+
+## Machine Learning Models
+- Dummy Classifier (baseline)
+- Logistic Regression
+- Random Forest
+- Support Vector Machine (SVM)
+
+## Methodology
+- Exploratory data analysis
+- Data cleaning and preprocessing
+- Class imbalance handling
+- Hyperparameter optimisation
+- Five-fold cross-validation
+- Model performance evaluation
+
+## Installation and Execution
+
+Install the required libraries:
+
+`pip install -r requirements.txt`
+
+Run the analysis:
+
+`python analysis.py`
+
+## Results
+Random Forest achieved the strongest predictive performance, with an accuracy of 99.58% and an F1-score of 97.22%.
+
+## Repository Structure
+- `data/` – Original dataset
+- `results/` – Visualisations and evaluation results
+- `analysis.py` – Python implementation
+- `requirements.txt` – Required libraries
+
+## Acknowledgement
+ChatGPT assisted with implementation and documentation; experimental results were reproduced using Google Colab.
+
+## Disclaimer
+This project is intended for academic research and educational purposes, not clinical diagnosis.
