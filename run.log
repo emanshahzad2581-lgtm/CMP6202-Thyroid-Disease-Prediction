@@ -1,0 +1,37 @@
+diagnosis
+negative                   2580
+compensated hypothyroid     154
+primary hypothyroid          64
+secondary hypothyroid         2
+Name: count, dtype: int64
+diagnosis
+negative                   901
+compensated hypothyroid     40
+primary hypothyroid         31
+Name: count, dtype: int64
+ID overlap 0
+Exact feature overlap 11
+Excluded test rows 13
+Dummy default {} 0.0
+Logistic default {} 0.6570705200416068
+Logistic tuned {'model__C': 1, 'model__class_weight': 'balanced'} 0.8385754652784867
+Forest default {} 0.9710739905558228
+Forest tuned {'model__class_weight': None, 'model__max_depth': 12} 0.9734233266130239
+SVM default {} 0.5693933753872902
+SVM tuned {'model__C': 1, 'model__class_weight': 'balanced'} 0.8399895935842185
+CV selected Forest tuned
+   model   stage split    cv_f1  accuracy  precision   recall       f1                                            parameters
+   Dummy default train 0.000000  0.921429   0.000000 0.000000 0.000000                                                    {}
+   Dummy default  test 0.000000  0.925965   0.000000 0.000000 0.000000                                                    {}
+Logistic default train 0.657071  0.961429   0.937500 0.545455 0.689655                                                    {}
+Logistic default  test 0.657071  0.969760   0.937500 0.633803 0.756303                                                    {}
+Logistic   tuned train 0.838575  0.975000   0.762238 0.990909 0.861660    {'model__C': 1, 'model__class_weight': 'balanced'}
+Logistic   tuned  test 0.838575  0.968717   0.707071 0.985915 0.823529    {'model__C': 1, 'model__class_weight': 'balanced'}
+  Forest default train 0.971074  1.000000   1.000000 1.000000 1.000000                                                    {}
+  Forest default  test 0.971074  0.995829   0.958904 0.985915 0.972222                                                    {}
+  Forest   tuned train 0.973423  1.000000   1.000000 1.000000 1.000000 {'model__class_weight': None, 'model__max_depth': 12}
+  Forest   tuned  test 0.973423  0.995829   0.958904 0.985915 0.972222 {'model__class_weight': None, 'model__max_depth': 12}
+     SVM default train 0.569393  0.953571   0.941176 0.436364 0.596273                                                    {}
+     SVM default  test 0.569393  0.964546   0.893617 0.591549 0.711864                                                    {}
+     SVM   tuned train 0.839990  0.980000   0.799270 0.995455 0.886640    {'model__C': 1, 'model__class_weight': 'balanced'}
+     SVM   tuned  test 0.839990  0.979145   0.793103 0.971831 0.873418    {'model__C': 1, 'model__class_weight': 'balanced'}
